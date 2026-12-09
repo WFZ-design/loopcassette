@@ -1,4 +1,4 @@
-<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><title>LoopCassette MT</title><style>
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"><title>LoopCassette MT</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0a0908"><link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LoopCassette"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><style>
 :root{--bg:#0a0908;--cr:#e8e5dc;--am:#ffcc3d;box-sizing:border-box;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a0908}}
 :root[data-theme=dark]{--bg:#0a0908}
@@ -400,4 +400,4 @@ if(a=='projsave')saveProj();else if(a=='projload')$('#pfile').click();else if(a=
 else if(a=='reps'){EXR=(EXR+1)%REPS.length;b.textContent='LOOPS ×'+REPS[EXR]}else if(a=='tchar'){TCH=!TCH;b.classList.toggle('on',TCH)}});
 
 {const pn=document.getElementById('pname');pn.value=LS.get('pname')||'';pn.addEventListener('input',()=>LS.set('pname',pn.value));pn.addEventListener('blur',()=>setTimeout(fit,150));pn.addEventListener('keydown',e=>{if(e.key=='Enter')pn.blur()})}
-</script></body></html>
+</script><script>if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(e){console.warn('SW',e)})})</script></body></html>
